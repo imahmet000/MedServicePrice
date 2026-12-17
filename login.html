@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="kk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Жүйеге кіру — MedServicePrice</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/auth.css"></head>
+<body class="auth-page" data-page="login">
+  <div class="auth-shell">
+    <section class="auth-story">
+      <a class="brand brand-light" href="login.html"><span class="brand-icon">✦</span> MedService<span>Price</span></a>
+      <div><span class="eyebrow">ҚЫЗМЕТТІ ТАҢДАУ ОҢАЙ</span><h1>Бағаларды<br><em>бір жерде</em><br>салыстырыңыз.</h1><p>Тіркеліп, медициналық қызметтерді іздеңіз және салыстырыңыз.</p><div class="story-badge">✚ &nbsp; Оқу жобасы · дереккөзді көрсету</div></div>
+      <small>Нақты қызмет бағасын клиниканың өзінен тексеріңіз.</small>
+    </section>
+    <main class="auth-main"><div class="auth-card">
+      <span class="auth-icon">✦</span><span class="auth-kicker">ҚОШ КЕЛДІҢІЗ</span>
+      <h1>Жүйеге кіру</h1><p class="auth-subtitle">Аккаунтыңызға кіріп, іздеуді жалғастырыңыз.</p>
+      <form id="auth-form" novalidate>
+        <label for="username">Логин</label><input id="username" name="username" autocomplete="username" minlength="3" maxlength="80" placeholder="Логинді енгізіңіз" required autofocus>
+        <label for="password">Құпиясөз</label><div class="password-row"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Құпиясөзді енгізіңіз" required><button class="show-password" type="button" aria-label="Құпиясөзді көрсету">Көрсету</button></div>
+        <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+        <button class="btn primary auth-submit" type="submit">Кіру <span>→</span></button>
+      </form>
+      <p class="auth-switch">Аккаунтыңыз жоқ па? <a href="register.html">Тіркелу</a></p>
+    </div></main>
+  </div><script src="js/auth.js"></script>
+</body></html>

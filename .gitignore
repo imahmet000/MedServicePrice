@@ -1,0 +1,12 @@
+.local/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.venv/
+.pytest_cache/
+.claude/
+.vscode/
+*.docx
+*.zip
+shots*/

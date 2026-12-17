@@ -1,0 +1,15 @@
+[Unit]
+Description=MedServicePrice approved source refresh
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=medserviceprice
+WorkingDirectory=/opt/medserviceprice
+EnvironmentFile=/etc/medserviceprice/refresh.env
+ExecStart=/opt/medserviceprice/.venv/bin/python /opt/medserviceprice/parsers/refresh_sources.py --automatic
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true

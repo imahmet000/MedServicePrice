@@ -1,0 +1,42 @@
+[
+  {
+    "key": "medpair-atyrau",
+    "name": "MED PAIR CLINIC",
+    "city": "Атырау",
+    "website": "https://medpair-clinic.kz/",
+    "price_url": "",
+    "booking_url": "https://medpair-clinic.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "iclinic-atyrau",
+    "name": "iClinic",
+    "city": "Атырау",
+    "website": "https://atyrau.iclinic.kz/",
+    "price_url": "https://atyrau.iclinic.kz/services",
+    "booking_url": "https://atyrau.iclinic.kz/services",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medkaz-kyzylorda",
+    "name": "МедиКаз",
+    "city": "Кызылорда",
+    "website": "https://kyzylorda.medclinik.kz/",
+    "price_url": "",
+    "booking_url": "https://kyzylorda.medclinik.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "home-doctor-taraz",
+    "name": "Домашний доктор",
+    "city": "Тараз",
+    "website": "https://taraz.zapoy.clinic/",
+    "price_url": "https://taraz.zapoy.clinic/price/",
+    "booking_url": "https://taraz.zapoy.clinic/price/",
+    "private": true,
+    "enabled": true
+  }
+]

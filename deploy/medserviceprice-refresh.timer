@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh MedServicePrice at 03:00 Astana time
+
+[Timer]
+OnCalendar=*-*-* 03:00:00 Asia/Almaty
+Persistent=true
+Unit=medserviceprice-refresh.service
+
+[Install]
+WantedBy=timers.target

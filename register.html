@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="kk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Тіркелу — MedServicePrice</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/auth.css"></head>
+<body class="auth-page" data-page="register">
+  <div class="auth-shell">
+    <section class="auth-story">
+      <a class="brand brand-light" href="login.html"><span class="brand-icon">✦</span> MedService<span>Price</span></a>
+      <div><span class="eyebrow">ЖАҢА АККАУНТ</span><h1>Іздеуді<br><em>ыңғайлы</em><br>бастаңыз.</h1><p>Қызметті табыңыз, баға аралығын таңдаңыз және клиникаларды салыстырыңыз.</p><div class="story-badge">✚ &nbsp; Оқу жобасы · дереккөзді көрсету</div></div>
+      <small>Нақты қызмет бағасын клиниканың өзінен тексеріңіз.</small>
+    </section>
+    <main class="auth-main"><div class="auth-card">
+      <span class="auth-icon">✦</span><span class="auth-kicker">БАСТАУ ҮШІН</span>
+      <h1>Аккаунт ашу</h1><p class="auth-subtitle">Логин мен қауіпсіз құпиясөз ойлап табыңыз.</p>
+      <form id="auth-form" novalidate>
+        <label for="first-name">Аты</label><input id="first-name" name="first_name" autocomplete="given-name" maxlength="80" placeholder="Мысалы: Әлия" required autofocus>
+        <label for="last-name">Тегі</label><input id="last-name" name="last_name" autocomplete="family-name" maxlength="80" placeholder="Мысалы: Серікова" required>
+        <label for="phone">Телефон <span class="optional">(міндетті емес)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" placeholder="+7 7XX XXX XX XX">
+        <label for="username">Логин</label><input id="username" name="username" autocomplete="username" minlength="3" maxlength="80" placeholder="Мысалы: aliya_s" required><small class="hint">Кемінде 3 таңба</small>
+        <label for="password">Құпиясөз</label><div class="password-row"><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="Құпиясөзді ойлап табыңыз" required><button class="show-password" type="button" aria-label="Құпиясөзді көрсету">Көрсету</button></div><small class="hint">Кемінде 8 таңба</small>
+        <label for="confirm">Құпиясөзді қайталау</label><input id="confirm" name="confirm" type="password" autocomplete="new-password" placeholder="Қайта енгізіңіз" required>
+        <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+        <button class="btn primary auth-submit" type="submit">Тіркелу <span>→</span></button>
+      </form>
+      <p class="auth-switch">Аккаунтыңыз бар ма? <a href="login.html">Кіру</a></p>
+    </div></main>
+  </div><script src="js/auth.js"></script>
+</body></html>

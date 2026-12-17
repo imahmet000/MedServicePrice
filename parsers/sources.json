@@ -1,0 +1,1162 @@
+[
+  {
+    "key": "epifanov-almaty-consultations",
+    "clinic": {
+      "key": "epifanov-almaty",
+      "name": "Клиника доктора Епифанова",
+      "city": "Алматы",
+      "website": "https://epifanoff-klinik.kz/",
+      "address": "ул. Навои, 208/3",
+      "phone": "+7 (700) 950-01-28",
+      "metadata_source_url": "https://epifanoff-klinik.kz/prices",
+      "verified_at": "2026-12-02T05:35:02Z",
+      "note": "Контакты проверены на официальной странице в браузере."
+    },
+    "url": "https://epifanoff-klinik.kz/prices",
+    "adapter": "epifanov_v1",
+    "mode": "manual",
+    "scope": "consultations-v1",
+    "policy": {
+      "decision": "unclear",
+      "reviewed_at": "2026-12-02T05:35:02Z",
+      "robots_url": "https://epifanoff-klinik.kz/robots.txt",
+      "robots_result": "Прайс не запрещён; есть wildcard-правила Tilda, требующие ручного разбора перед автоматизацией.",
+      "terms_url": "https://epifanoff-klinik.kz/policy",
+      "reason": "Условия регулярного сбора не установлены. Проверены robots.txt, подвал сайта и политика конфиденциальности. Только ручная выборка; автоматизация выключена."
+    }
+  },
+  {
+    "key": "citymed-shymkent-selected",
+    "clinic": {
+      "key": "citymed-shymkent",
+      "name": "CITYMED",
+      "city": "Шымкент",
+      "website": "https://city-med.kz/",
+      "address": "ул. Ахмет Байтурсынов, 10Б",
+      "phone": "+7 (778) 341-20-45",
+      "metadata_source_url": "https://city-med.kz/prices",
+      "verified_at": "2026-12-02T05:35:12Z",
+      "note": "Адрес из подвала прайса: 10Б. Политика конфиденциальности указывает 90/1; адрес необходимо уточнить у клиники."
+    },
+    "url": "https://city-med.kz/prices",
+    "adapter": "citymed_v1",
+    "mode": "manual",
+    "scope": "selected-diagnostics-v1",
+    "policy": {
+      "decision": "unclear",
+      "reviewed_at": "2026-12-02T05:35:12Z",
+      "robots_url": "https://city-med.kz/robots.txt",
+      "robots_result": "Allow: /; Disallow: /api/. Прайс не запрещён.",
+      "terms_url": "https://city-med.kz/privacypolicy",
+      "reason": "Политика конфиденциальности не устанавливает условия регулярного сбора. Ручная выборка; автоматизация выключена. Нужен отдельный проверенный HTML-адаптер."
+    }
+  },
+  {
+    "key": "gmb2-astana-pediatric-ultrasound",
+    "clinic": {
+      "key": "gmb2-astana",
+      "name": "Городская многопрофильная больница №2",
+      "city": "Астана",
+      "website": "https://astanaclinic.kz/",
+      "address": "ул. Турара Рыскулова 6, 8",
+      "phone": "8 (7172) 57-72-45",
+      "metadata_source_url": "https://astanaclinic.kz/index.php/ru/30-prejskurant",
+      "verified_at": "2026-12-02T05:35:36Z",
+      "note": "Ручная проверка официального сайта. Раздел «Центр охраны плода», опубликован 15.07.2024; дата публикации не является датой проверки."
+    },
+    "url": "https://astanaclinic.kz/index.php/ru/30-prejskurant",
+    "adapter": "astanaclinic_v1",
+    "mode": "manual",
+    "scope": "pediatric-ultrasound-rk-v1",
+    "policy": {
+      "decision": "unclear",
+      "reviewed_at": "2026-12-02T05:35:36Z",
+      "robots_url": "https://astanaclinic.kz/robots.txt",
+      "robots_result": "Служебные каталоги Joomla запрещены; выбранный прайс не запрещён.",
+      "terms_url": "https://astanaclinic.kz/index.php/ru/o-nas/normativno-pravovye-akty",
+      "reason": "В публичных правилах и нормативных документах условия автоматизированного сбора не установлены. Ручная выборка; автоматизация выключена. HTML-адаптер не реализован."
+    }
+  },
+  {
+    "key": "alanda-karaganda-pending",
+    "clinic": {
+      "key": "alanda-karaganda",
+      "name": "Alanda Clinic",
+      "city": "Караганда",
+      "website": "https://www.alanda-clinic.kz/",
+      "address": "ул. Пичугина, 243",
+      "phone": "+7 (701) 221-18-19",
+      "metadata_source_url": "https://www.alanda-clinic.kz/ru/pages/patients.html",
+      "verified_at": "2026-12-02T05:36:00Z",
+      "note": "Контакты из официальной страницы через поисковый просмотр; требуется прямая повторная проверка. Цены не импортированы."
+    },
+    "url": "https://www.alanda-clinic.kz/ru/pages/patients.html",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Найдена ссылка на прайс 2026. Сам прайс, robots.txt и правила сбора ещё не проверены; импорт цен пропущен."
+    }
+  },
+  {
+    "key": "aigerim-aktobe-pending",
+    "clinic": {
+      "key": "aigerim-aktobe",
+      "name": "Клиника «Айгерим» — Пацаева",
+      "city": "Актобе",
+      "website": "https://www.aigerim.info/",
+      "address": "ул. Пацаева 7/1",
+      "phone": "+7 (7132) 905-100",
+      "metadata_source_url": "https://www.aigerim.info/ru/contacts",
+      "verified_at": "2026-12-02T05:36:00Z",
+      "note": "Один филиал сети. Контакты из официальной страницы через поисковый просмотр; цены других филиалов не переносятся."
+    },
+    "url": "https://www.aigerim.info/ru/contacts",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Найдена ссылка «Прайс-лист». Сам прайс, robots.txt и правила сбора ещё не проверены; импорт цен пропущен."
+    }
+  },
+  {
+    "key": "muhambet-aktau-pending",
+    "clinic": {
+      "key": "muhambet-aktau",
+      "name": "МЦ Мұхамбет",
+      "city": "Баскудук",
+      "website": "https://mukhambet.kz/",
+      "address": "ж/м Болашак, ул. Атамекен, 15/1",
+      "phone": "+7 (701) 103-66-34",
+      "metadata_source_url": "https://mukhambet.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "В исходном файле указан Актау; официальный сайт указывает село Баскудук. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://mukhambet.kz/prices",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "sapamed-aktobe-pending",
+    "clinic": {
+      "key": "sapamed-aktobe",
+      "name": "SapaMED",
+      "city": "Актобе",
+      "website": "https://www.sapamedclinic.com/",
+      "address": "ул. Тәуелсіздік 18А",
+      "phone": "8 747 234 32 73",
+      "metadata_source_url": "https://www.sapamedclinic.com/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://www.sapamedclinic.com/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "medlife-family-almaty-pending",
+    "clinic": {
+      "key": "medlife-family-almaty",
+      "name": "MEDLIFE FAMILY",
+      "city": "Алматы",
+      "website": "https://med-life.kz/",
+      "address": "",
+      "phone": "+7 778 219 78 77",
+      "metadata_source_url": "https://med-life.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://med-life.kz/price/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "prime-green-clinic-almaty-pending",
+    "clinic": {
+      "key": "prime-green-clinic-almaty",
+      "name": "Prime Green Clinic",
+      "city": "Астана",
+      "website": "https://primegc.kz/",
+      "address": "",
+      "phone": "",
+      "metadata_source_url": "https://primegc.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "В исходном файле указан Алматы; официальный сайт указывает Астану, ул. Сауран, 21. Контакты требуют прямой повторной проверки. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://primegc.kz/price-list/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "sema-almaty-pending",
+    "clinic": {
+      "key": "sema-almaty",
+      "name": "SEMA Hospital Almaty",
+      "city": "Алматы",
+      "website": "https://www.semahospital.kz/",
+      "address": "ул. Наурызбай батыра 31",
+      "phone": "+7 (727) 3 100 103",
+      "metadata_source_url": "https://www.semahospital.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://www.semahospital.kz/price.php?lang=ru",
+    "adapter": "sema_manual_v1",
+    "mode": "manual",
+    "scope": "public-pricelist-selected-v1",
+    "policy": {
+      "decision": "unclear",
+      "reason": "Однократная загрузка с публичной страницы через браузер. Условия регулярного сбора не подтверждены; автоматизация выключена."
+    }
+  },
+  {
+    "key": "yesmed-almaty-pending",
+    "clinic": {
+      "key": "yesmed-almaty",
+      "name": "Yesmed Clinic",
+      "city": "Алматы",
+      "website": "https://yesmed.kz/",
+      "address": "Кожабекова 17/1",
+      "phone": "+7 (777) 112 15 30",
+      "metadata_source_url": "https://yesmed.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://yesmed.kz/ceny-na-uslugi",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "aisera-astana-pending",
+    "clinic": {
+      "key": "aisera-astana",
+      "name": "Aisera Clinic",
+      "city": "Астана",
+      "website": "https://aiseraclinic.kz/",
+      "address": "ул. Жумекена Нажимеденова, 14",
+      "phone": "+7 708 425 0938",
+      "metadata_source_url": "https://aiseraclinic.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://aiseraclinic.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "altay-astana-pending",
+    "clinic": {
+      "key": "altay-astana",
+      "name": "Altai Clinic",
+      "city": "Астана",
+      "website": "https://altayclinic.kz/",
+      "address": "",
+      "phone": "",
+      "metadata_source_url": "https://altayclinic.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://altayclinic.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "assyl-astana-pending",
+    "clinic": {
+      "key": "assyl-astana",
+      "name": "Assyl Astana Clinic",
+      "city": "Астана",
+      "website": "https://assylclinic.kz/",
+      "address": "ул. К. Куанышбаева 11Б, НП 11",
+      "phone": "+7 (700) 027-22-77",
+      "metadata_source_url": "https://assylclinic.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://assylclinic.kz/prices",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "inmed-astana-pending",
+    "clinic": {
+      "key": "inmed-astana",
+      "name": "INmed",
+      "city": "Астана",
+      "website": "https://inmed.kz/",
+      "address": "",
+      "phone": "+7 778 388 79 61",
+      "metadata_source_url": "https://inmed.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://inmed.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "ks-dynasty-astana-pending",
+    "clinic": {
+      "key": "ks-dynasty-astana",
+      "name": "KS Dynasty",
+      "city": "Астана",
+      "website": "https://ksdynasty.kz/",
+      "address": "ул. Санжара Асфендиярова, 4, н.п. 21",
+      "phone": "+7 771 407 04 23",
+      "metadata_source_url": "https://ksdynasty.kz/medical/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://ksdynasty.kz/medical/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "medi-art-astana-pending",
+    "clinic": {
+      "key": "medi-art-astana",
+      "name": "Medi-Art",
+      "city": "Астана",
+      "website": "https://medi-art.kz/",
+      "address": "",
+      "phone": "+7 (777) 955-59-95",
+      "metadata_source_url": "https://medi-art.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://medi-art.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "medifort-astana-pending",
+    "clinic": {
+      "key": "medifort-astana",
+      "name": "Medifort",
+      "city": "Астана",
+      "website": "https://medifort.kz/",
+      "address": "",
+      "phone": "+7 700 300 21 24",
+      "metadata_source_url": "https://medifort.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальный сайт указывает два филиала: ул. Санжара Асфендиярова, 9 и ул. Жубана Молдагалиева, 1; цены по филиалам не проверены. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://medifort.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "trustmed-astana-pending",
+    "clinic": {
+      "key": "trustmed-astana",
+      "name": "TrustMed",
+      "city": "Астана",
+      "website": "https://trustmed.kz/ru/",
+      "address": "",
+      "phone": "",
+      "metadata_source_url": "https://trustmed.kz/ru/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://trustmed.kz/ru/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "nova-med-zhezkazgan-pending",
+    "clinic": {
+      "key": "nova-med-zhezkazgan",
+      "name": "Nova Medical Centre",
+      "city": "Жезказган",
+      "website": "https://nova-med.kz/zheskazgan",
+      "address": "",
+      "phone": "+7 700 400 33 33",
+      "metadata_source_url": "https://nova-med.kz/zheskazgan",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Общий телефон сети; адрес филиала уточняется. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://nova-med.kz/zheskazgan",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "gala-karaganda-pending",
+    "clinic": {
+      "key": "gala-karaganda",
+      "name": "Gala Клиника",
+      "city": "Караганда",
+      "website": "https://galaklinika.kz/",
+      "address": "ул. Ержанова, 41/1",
+      "phone": "+7 (7212) 99 66 03",
+      "metadata_source_url": "https://galaklinika.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://galaklinika.kz/prais-list/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "sanad-karaganda-pending",
+    "clinic": {
+      "key": "sanad-karaganda",
+      "name": "SANAD",
+      "city": "Караганда",
+      "website": "https://www.sanadmed.kz/",
+      "address": "",
+      "phone": "",
+      "metadata_source_url": "https://www.sanadmed.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://www.sanadmed.kz/price",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "avicenna-kokshetau-pending",
+    "clinic": {
+      "key": "avicenna-kokshetau",
+      "name": "Авиценна",
+      "city": "Кокшетау",
+      "website": "https://avicenna-kokshe.kz/ru/",
+      "address": "ул. Абая, 156А",
+      "phone": "8 (7162) 72-33-33",
+      "metadata_source_url": "https://avicenna-kokshe.kz/ru/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://avicenna-kokshe.kz/ru/services",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "artromed-kostanay-pending",
+    "clinic": {
+      "key": "artromed-kostanay",
+      "name": "Артромед",
+      "city": "Костанай",
+      "website": "https://artromedkst.kz/",
+      "address": "",
+      "phone": "8 776 911 12 66",
+      "metadata_source_url": "https://artromedkst.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://artromedkst.kz/chastnaya-klinika-kostanay",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "densaulyk-kostanay-pending",
+    "clinic": {
+      "key": "densaulyk-kostanay",
+      "name": "Денсаулық",
+      "city": "Костанай",
+      "website": "https://densaulyk-clinic.kz/",
+      "address": "ул. Майлина, 57",
+      "phone": "",
+      "metadata_source_url": "https://densaulyk-clinic.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://densaulyk-clinic.kz/price",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "dariya-med-kyzylorda-pending",
+    "clinic": {
+      "key": "dariya-med-kyzylorda",
+      "name": "Dariya Med",
+      "city": "Кызылорда",
+      "website": "https://dariya-med.kz/",
+      "address": "ул. Толе би 98",
+      "phone": "+7 (771) 087-77-70",
+      "metadata_source_url": "https://dariya-med.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://dariya-med.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "iskakova-pavlodar-pending",
+    "clinic": {
+      "key": "iskakova-pavlodar",
+      "name": "Клиника Искакова",
+      "city": "Павлодар",
+      "website": "https://www.klinika-iskakova.kz/",
+      "address": "ул. Гагарина, 16",
+      "phone": "+7 707 277 75 04",
+      "metadata_source_url": "https://www.klinika-iskakova.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://www.klinika-iskakova.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "batmed-petropavlovsk-pending",
+    "clinic": {
+      "key": "batmed-petropavlovsk",
+      "name": "Клиника доктора Батыревой",
+      "city": "Петропавловск",
+      "website": "https://batmed.kz/",
+      "address": "ул. Ауэзова, 147",
+      "phone": "+7 (708) 432-24-66",
+      "metadata_source_url": "https://batmed.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://batmed.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "nova-med-semey-pending",
+    "clinic": {
+      "key": "nova-med-semey",
+      "name": "Nova Medical Centre",
+      "city": "Семей",
+      "website": "https://nova-med.kz/semey",
+      "address": "",
+      "phone": "+7 700 400 33 33",
+      "metadata_source_url": "https://nova-med.kz/semey",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Общий телефон сети; адрес филиала уточняется. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://nova-med.kz/semey",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "hak-taldykorgan-pending",
+    "clinic": {
+      "key": "hak-taldykorgan",
+      "name": "Медицинский центр ХАК",
+      "city": "Талдыкорган",
+      "website": "https://hakmedical.kz/",
+      "address": "",
+      "phone": "",
+      "metadata_source_url": "https://hakmedical.kz/ru/page/uslugi-polikliniki-g-taldykorgan",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Контакты конкретного филиала уточняются. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://hakmedical.kz/ru/page/uslugi-polikliniki-g-taldykorgan",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "brak-semya-taraz-pending",
+    "clinic": {
+      "key": "brak-semya-taraz",
+      "name": "Брак и семья",
+      "city": "Тараз",
+      "website": "https://online.tararaka.kz/",
+      "address": "мкр. АСА, 24а",
+      "phone": "+7 700 331 15 92",
+      "metadata_source_url": "https://online.tararaka.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://online.tararaka.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "elitemed-uralsk-pending",
+    "clinic": {
+      "key": "elitemed-uralsk",
+      "name": "EliteMed",
+      "city": "Уральск",
+      "website": "https://elitemed.kz/",
+      "address": "ул. Мажита Жунисова, 102",
+      "phone": "+7 778 138 76 02",
+      "metadata_source_url": "https://elitemed.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://elitemed.kz/price",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "sitimed-uralsk-pending",
+    "clinic": {
+      "key": "sitimed-uralsk",
+      "name": "SitiMed",
+      "city": "Уральск",
+      "website": "https://www.sitimed.kz/",
+      "address": "ул. А. Молдагуловой, 3",
+      "phone": "8 (7112) 51-70-22",
+      "metadata_source_url": "https://www.sitimed.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://www.sitimed.kz/price",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "nova-med-oskemen-pending",
+    "clinic": {
+      "key": "nova-med-oskemen",
+      "name": "Nova Medical Centre",
+      "city": "Усть-Каменогорск",
+      "website": "https://nova-med.kz/ust-kamenogorsk",
+      "address": "",
+      "phone": "+7 700 400 33 33",
+      "metadata_source_url": "https://nova-med.kz/ust-kamenogorsk",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Общий телефон сети; адрес филиала уточняется. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://nova-med.kz/ust-kamenogorsk",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "asmedek-oskemen-pending",
+    "clinic": {
+      "key": "asmedek-oskemen",
+      "name": "Асмедэк",
+      "city": "Усть-Каменогорск",
+      "website": "https://asmedek.kz/",
+      "address": "",
+      "phone": "+7 771 394 13 54",
+      "metadata_source_url": "https://asmedek.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://asmedek.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "euromed-oskemen-pending",
+    "clinic": {
+      "key": "euromed-oskemen",
+      "name": "Евромед",
+      "city": "Усть-Каменогорск",
+      "website": "https://www.euromed.kz/",
+      "address": "",
+      "phone": "+7 747 703-603-2",
+      "metadata_source_url": "https://www.euromed.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальный сайт указывает два корпуса: ул. Кайсенова, 61 и ул. Астана, 46; цены по корпусам не проверены. Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://www.euromed.kz/price",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "sunkar-premium-shymkent-pending",
+    "clinic": {
+      "key": "sunkar-premium-shymkent",
+      "name": "Sunkar Premium",
+      "city": "Шымкент",
+      "website": "https://sunkarpremium.kz/",
+      "address": "ул. Дулати, 59",
+      "phone": "+7 702 906 35 87",
+      "metadata_source_url": "https://sunkarpremium.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://sunkarpremium.kz/ru/prices",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "kozhabekova-shymkent-pending",
+    "clinic": {
+      "key": "kozhabekova-shymkent",
+      "name": "Клиника Кожабекова",
+      "city": "Шымкент",
+      "website": "https://kozhabekova.kz/",
+      "address": "мкр. Нурсат, 170, 1 этаж",
+      "phone": "+7 (702) 969-33-40",
+      "metadata_source_url": "https://kozhabekova.kz/ru",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://kozhabekova.kz/ru/prices",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "khadisha-shymkent-pending",
+    "clinic": {
+      "key": "khadisha-shymkent",
+      "name": "Клиника Хадиша",
+      "city": "Шымкент",
+      "website": "https://khadisha.kz/",
+      "address": "мкр. Асар, ул. Ақкөпір, 1/1",
+      "phone": "+7 (700) 555-25-25",
+      "metadata_source_url": "https://khadisha.kz/",
+      "verified_at": "2026-12-03T05:53:15+00:00",
+      "note": "Официальная страница просмотрена через поисковый индекс; прямую повторную проверку следует выполнить при следующем обновлении."
+    },
+    "url": "https://khadisha.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Контакты проверены по публичной странице; прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "darmed-almaty-pending",
+    "clinic": {
+      "key": "darmed-almaty",
+      "name": "DARMED",
+      "city": "Алматы",
+      "website": "https://darmedkz.com/",
+      "address": "",
+      "phone": "+7 705 873 23 31",
+      "metadata_source_url": "https://insta.darmedkz.com/?city=almaty",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Сеть имеет несколько филиалов в городе; адрес и прайс конкретного филиала следует уточнить. Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://darmedkz.com/prices",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "medea-almaty-pending",
+    "clinic": {
+      "key": "medea-almaty",
+      "name": "MEDEA Clinic",
+      "city": "Алматы",
+      "website": "https://medea.kz/",
+      "address": "ул. Сатпаева 77",
+      "phone": "+7 (778) 331 86 20",
+      "metadata_source_url": "https://www.medea.kz/",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://medea.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "mediker-alatau-almaty-pending",
+    "clinic": {
+      "key": "mediker-alatau-almaty",
+      "name": "ALATAU ASSISTANCE (MEDIKER)",
+      "city": "Алматы",
+      "website": "https://www.mediker.kz/",
+      "address": "ул. Навои 310",
+      "phone": "+7 (777) 481 95 95",
+      "metadata_source_url": "https://www.mediker.kz/medicinskie-centry/mc-alatau-assistance",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Официальное название центра: ALATAU ASSISTANCE. Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://www.mediker.kz/download/documents/preiskurant-mediker-alatau.pdf",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "academy-health-almaty-pending",
+    "clinic": {
+      "key": "academy-health-almaty",
+      "name": "Академия Здоровья",
+      "city": "Алматы",
+      "website": "https://almatyhealth.kz/",
+      "address": "ул. Богенбай батыра, 149",
+      "phone": "+7 (727) 313-15-25",
+      "metadata_source_url": "https://almatyhealth.kz/kontakty",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://almatyhealth.kz/price",
+    "adapter": "academy_manual_v1",
+    "mode": "manual",
+    "scope": "consultations-selected-v1",
+    "policy": {
+      "decision": "unclear",
+      "reason": "Страница просмотрена вручную; robots.txt и условия автоматизированного сбора не подтверждены. Автоматизация выключена."
+    }
+  },
+  {
+    "key": "darmed-astana-pending",
+    "clinic": {
+      "key": "darmed-astana",
+      "name": "DARMED",
+      "city": "Астана",
+      "website": "https://darmedkz.com/",
+      "address": "",
+      "phone": "+7 705 595 81 99",
+      "metadata_source_url": "https://insta.darmedkz.com/?city=astana",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Сеть имеет несколько филиалов в городе; адрес и прайс конкретного филиала следует уточнить. Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://darmedkz.com/prices",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "m1-clinic-astana-pending",
+    "clinic": {
+      "key": "m1-clinic-astana",
+      "name": "Клиника ЭКО М1",
+      "city": "Астана",
+      "website": "https://m1-clinic.kz/",
+      "address": "ул. Тараса Шевченко 10/2",
+      "phone": "+7 (747) 132 04 30",
+      "metadata_source_url": "https://m1-clinic.kz/contact/",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://m1-clinic.kz/price/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "tomotherapy-umit-astana-pending",
+    "clinic": {
+      "key": "tomotherapy-umit-astana",
+      "name": "Онкологический центр томотерапии ҮМІТ",
+      "city": "Астана",
+      "website": "https://tomo.kz/",
+      "address": "пр. Абылай хана, 42/1",
+      "phone": "+7 (7172) 95 44 84",
+      "metadata_source_url": "https://tomo.kz/info/price-list/",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://tomo.kz/info/price-list/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "medcenter-zhezkazgan-pending",
+    "clinic": {
+      "key": "medcenter-zhezkazgan",
+      "name": "Медицинский центр Жезказган",
+      "city": "Жезказган",
+      "website": "https://medcenter-zhezkazgan.kz/",
+      "address": "пр. Алашахана, 66",
+      "phone": "+7 (7102) 74-43-68",
+      "metadata_source_url": "https://medcenter-zhezkazgan.kz/contacts/",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://medcenter-zhezkazgan.kz/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "mitraliya-petropavlovsk-pending",
+    "clinic": {
+      "key": "mitraliya-petropavlovsk",
+      "name": "Митралия",
+      "city": "Петропавловск",
+      "website": "https://mitraliya.kz/",
+      "address": "",
+      "phone": "+7 (7152) 63-01-75",
+      "metadata_source_url": "https://yandex.kz/maps/ru/org/m_tral_a/1639684682/",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Данные справочника; указаны несколько адресов, филиал необходимо уточнить. Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://mitraliya.kz/pricing",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "daniyamed-turkestan-pending",
+    "clinic": {
+      "key": "daniyamed-turkestan",
+      "name": "Дания Мед",
+      "city": "Туркестан",
+      "website": "https://daniyamed.kz/",
+      "address": "",
+      "phone": "+7 777 011 80 80",
+      "metadata_source_url": "https://daniyamed.kz/kontakty/",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Сайт указывает несколько адресов: 40-я улица, 3 и кабинет КТ/МРТ, 160-й квартал, 5/1; цены по филиалам не проверены. Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://daniyamed.kz/prejskurant/",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "darmed-shymkent-pending",
+    "clinic": {
+      "key": "darmed-shymkent",
+      "name": "DARMED",
+      "city": "Шымкент",
+      "website": "https://darmedkz.com/",
+      "address": "",
+      "phone": "+7 705 873 23 31",
+      "metadata_source_url": "https://insta.darmedkz.com/?city=shymkent",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Сеть имеет несколько филиалов в городе; адрес и прайс конкретного филиала следует уточнить. Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://darmedkz.com/prices",
+    "adapter": "pending",
+    "mode": "skipped",
+    "scope": "pending",
+    "policy": {
+      "decision": "not_reviewed",
+      "reason": "Прайс, условия доступа и robots.txt не проверены. Цены не импортированы."
+    }
+  },
+  {
+    "key": "epifanov-almaty-procedures",
+    "clinic": {
+      "key": "epifanov-almaty",
+      "name": "Клиника доктора Епифанова",
+      "city": "Алматы",
+      "website": "https://epifanoff-klinik.kz/",
+      "address": "ул. Навои, 208/3",
+      "phone": "+7 (700) 950-01-28",
+      "metadata_source_url": "https://epifanoff-klinik.kz/prices",
+      "verified_at": "2026-12-02T05:35:02Z",
+      "note": "Контакты проверены на официальной странице в браузере."
+    },
+    "url": "https://epifanoff-klinik.kz/prices",
+    "adapter": "epifanov_procedures_manual_v1",
+    "mode": "manual",
+    "scope": "procedures-v1",
+    "policy": {
+      "decision": "unclear",
+      "reviewed_at": "2026-12-02T05:35:02Z",
+      "robots_url": "https://epifanoff-klinik.kz/robots.txt",
+      "robots_result": "Прайс не запрещён; есть wildcard-правила Tilda, требующие ручного разбора перед автоматизацией.",
+      "terms_url": "https://epifanoff-klinik.kz/policy",
+      "reason": "Условия регулярного сбора не установлены. Проверены robots.txt, подвал сайта и политика конфиденциальности. Только ручная выборка; автоматизация выключена."
+    }
+  },
+  {
+    "key": "academy-health-almaty-catalogue",
+    "clinic": {
+      "key": "academy-health-almaty",
+      "name": "Академия Здоровья",
+      "city": "Алматы",
+      "website": "https://almatyhealth.kz/",
+      "address": "ул. Богенбай батыра, 149",
+      "phone": "+7 (727) 313-15-25",
+      "metadata_source_url": "https://almatyhealth.kz/kontakty",
+      "verified_at": "2026-12-03T05:54:09+00:00",
+      "note": "Страница просмотрена через поисковый индекс; требуется прямая повторная проверка."
+    },
+    "url": "https://almatyhealth.kz/price",
+    "adapter": "academy_manual_v1",
+    "mode": "manual",
+    "scope": "catalogue-except-consultations-v1",
+    "policy": {
+      "decision": "unclear",
+      "reason": "Страница просмотрена вручную; robots.txt и условия автоматизированного сбора не подтверждены. Автоматизация выключена."
+    }
+  }
+]

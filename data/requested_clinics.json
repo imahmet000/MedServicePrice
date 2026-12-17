@@ -1,0 +1,512 @@
+[
+  {
+    "key": "muhambet-aktau",
+    "name": "МЦ Мұхамбет",
+    "city": "Актау",
+    "website": "https://mukhambet.kz/",
+    "price_url": "https://mukhambet.kz/prices",
+    "booking_url": "https://mukhambet.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "sapamed-aktobe",
+    "name": "SapaMED",
+    "city": "Актобе",
+    "website": "https://www.sapamedclinic.com/",
+    "price_url": "https://www.sapamedclinic.com/",
+    "booking_url": "https://www.sapamedclinic.com/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "darmed-almaty",
+    "name": "DARMED",
+    "city": "Алматы",
+    "website": "https://darmedkz.com/",
+    "price_url": "https://darmedkz.com/prices",
+    "booking_url": "https://darmedkz.com/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medea-almaty",
+    "name": "MEDEA Clinic",
+    "city": "Алматы",
+    "website": "https://medea.kz/",
+    "price_url": "https://medea.kz/",
+    "booking_url": "https://medea.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "mediker-alatau-almaty",
+    "name": "MEDIKER Alatau",
+    "city": "Алматы",
+    "website": "https://www.mediker.kz/",
+    "price_url": "https://www.mediker.kz/download/documents/preiskurant-mediker-alatau.pdf",
+    "booking_url": "https://www.mediker.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medlife-family-almaty",
+    "name": "MEDLIFE FAMILY",
+    "city": "Алматы",
+    "website": "https://med-life.kz/",
+    "price_url": "https://med-life.kz/price/",
+    "booking_url": "https://med-life.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "prime-green-clinic-almaty",
+    "name": "Prime Green Clinic",
+    "city": "Алматы",
+    "website": "https://primegc.kz/",
+    "price_url": "https://primegc.kz/price-list/",
+    "booking_url": "https://primegc.kz/price-list/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "sema-almaty",
+    "name": "SEMA Hospital Almaty",
+    "city": "Алматы",
+    "website": "https://www.semahospital.kz/",
+    "price_url": "https://www.semahospital.kz/price.php?lang=ru",
+    "booking_url": "https://www.semahospital.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "yesmed-almaty",
+    "name": "Yesmed Clinic",
+    "city": "Алматы",
+    "website": "https://yesmed.kz/",
+    "price_url": "https://yesmed.kz/ceny-na-uslugi",
+    "booking_url": "https://yesmed.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "academy-health-almaty",
+    "name": "Академия Здоровья",
+    "city": "Алматы",
+    "website": "https://almatyhealth.kz/",
+    "price_url": "https://almatyhealth.kz/price",
+    "booking_url": "https://almatyhealth.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "epifanoff-almaty",
+    "name": "Клиника доктора Епифанова",
+    "city": "Алматы",
+    "website": "https://epifanoff-klinik.kz/",
+    "price_url": "https://epifanoff-klinik.kz/prices",
+    "booking_url": "https://epifanoff-klinik.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "aisera-astana",
+    "name": "Aisera Clinic",
+    "city": "Астана",
+    "website": "https://aiseraclinic.kz/",
+    "price_url": "https://aiseraclinic.kz/",
+    "booking_url": "https://aiseraclinic.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "altay-astana",
+    "name": "Altai Clinic",
+    "city": "Астана",
+    "website": "https://altayclinic.kz/",
+    "price_url": "https://altayclinic.kz/",
+    "booking_url": "https://altayclinic.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "assyl-astana",
+    "name": "Assyl Astana Clinic",
+    "city": "Астана",
+    "website": "https://assylclinic.kz/",
+    "price_url": "https://assylclinic.kz/prices",
+    "booking_url": "https://assylclinic.kz/prices",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "darmed-astana",
+    "name": "DARMED",
+    "city": "Астана",
+    "website": "https://darmedkz.com/",
+    "price_url": "https://darmedkz.com/prices",
+    "booking_url": "https://darmedkz.com/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "inmed-astana",
+    "name": "INmed",
+    "city": "Астана",
+    "website": "https://inmed.kz/",
+    "price_url": "https://inmed.kz/",
+    "booking_url": "https://inmed.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "ks-dynasty-astana",
+    "name": "KS Dynasty",
+    "city": "Астана",
+    "website": "https://ksdynasty.kz/",
+    "price_url": "https://ksdynasty.kz/medical/",
+    "booking_url": "https://ksdynasty.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medi-art-astana",
+    "name": "Medi-Art",
+    "city": "Астана",
+    "website": "https://medi-art.kz/",
+    "price_url": "https://medi-art.kz/",
+    "booking_url": "https://medi-art.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medifort-astana",
+    "name": "Medifort",
+    "city": "Астана",
+    "website": "https://medifort.kz/",
+    "price_url": "https://medifort.kz/",
+    "booking_url": "https://medifort.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "trustmed-astana",
+    "name": "TrustMed",
+    "city": "Астана",
+    "website": "https://trustmed.kz/ru/",
+    "price_url": "https://trustmed.kz/ru/",
+    "booking_url": "https://trustmed.kz/ru/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "m1-clinic-astana",
+    "name": "Клиника ЭКО М1",
+    "city": "Астана",
+    "website": "https://m1-clinic.kz/",
+    "price_url": "https://m1-clinic.kz/price/",
+    "booking_url": "https://m1-clinic.kz/price/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "tomotherapy-umit-astana",
+    "name": "Онкологический центр томотерапии ҮМІТ",
+    "city": "Астана",
+    "website": "https://tomo.kz/",
+    "price_url": "https://tomo.kz/info/price-list/",
+    "booking_url": "https://tomo.kz/info/price-list/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medpair-atyrau",
+    "name": "MED PAIR CLINIC",
+    "city": "Атырау",
+    "website": "https://medpair-clinic.kz/",
+    "price_url": "",
+    "booking_url": "https://medpair-clinic.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "iclinic-atyrau",
+    "name": "iClinic",
+    "city": "Атырау",
+    "website": "https://atyrau.iclinic.kz/",
+    "price_url": "https://atyrau.iclinic.kz/services",
+    "booking_url": "https://atyrau.iclinic.kz/services",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "nova-med-zhezkazgan",
+    "name": "Nova Medical Centre",
+    "city": "Жезказган",
+    "website": "https://nova-med.kz/zheskazgan",
+    "price_url": "https://nova-med.kz/zheskazgan",
+    "booking_url": "https://nova-med.kz/zheskazgan",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medcenter-zhezkazgan",
+    "name": "Медицинский центр Жезказган",
+    "city": "Жезказган",
+    "website": "https://medcenter-zhezkazgan.kz/",
+    "price_url": "",
+    "booking_url": "https://medcenter-zhezkazgan.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "gala-karaganda",
+    "name": "Gala Клиника",
+    "city": "Караганда",
+    "website": "https://galaklinika.kz/",
+    "price_url": "https://galaklinika.kz/prais-list/",
+    "booking_url": "https://galaklinika.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "sanad-karaganda",
+    "name": "SANAD",
+    "city": "Караганда",
+    "website": "https://www.sanadmed.kz/",
+    "price_url": "https://www.sanadmed.kz/price",
+    "booking_url": "https://www.sanadmed.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "avicenna-kokshetau",
+    "name": "Авиценна",
+    "city": "Кокшетау",
+    "website": "https://avicenna-kokshe.kz/ru/",
+    "price_url": "https://avicenna-kokshe.kz/ru/services",
+    "booking_url": "https://avicenna-kokshe.kz/ru/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "artromed-kostanay",
+    "name": "Артромед",
+    "city": "Костанай",
+    "website": "https://artromedkst.kz/",
+    "price_url": "https://artromedkst.kz/chastnaya-klinika-kostanay",
+    "booking_url": "https://artromedkst.kz/chastnaya-klinika-kostanay",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "densaulyk-kostanay",
+    "name": "Денсаулық",
+    "city": "Костанай",
+    "website": "https://densaulyk-clinic.kz/",
+    "price_url": "https://densaulyk-clinic.kz/price",
+    "booking_url": "https://densaulyk-clinic.kz/price",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "dariya-med-kyzylorda",
+    "name": "Dariya Med",
+    "city": "Кызылорда",
+    "website": "https://dariya-med.kz/",
+    "price_url": "https://dariya-med.kz/",
+    "booking_url": "https://dariya-med.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "medkaz-kyzylorda",
+    "name": "МедиКаз",
+    "city": "Кызылорда",
+    "website": "https://kyzylorda.medclinik.kz/",
+    "price_url": "",
+    "booking_url": "https://kyzylorda.medclinik.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "iskakova-pavlodar",
+    "name": "Клиника Искакова",
+    "city": "Павлодар",
+    "website": "https://www.klinika-iskakova.kz/",
+    "price_url": "",
+    "booking_url": "https://www.klinika-iskakova.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "batmed-petropavlovsk",
+    "name": "Клиника доктора Батыревой",
+    "city": "Петропавловск",
+    "website": "https://batmed.kz/",
+    "price_url": "https://batmed.kz/",
+    "booking_url": "https://batmed.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "mitraliya-petropavlovsk",
+    "name": "Митралия",
+    "city": "Петропавловск",
+    "website": "https://mitraliya.kz/",
+    "price_url": "https://mitraliya.kz/pricing",
+    "booking_url": "https://mitraliya.kz/pricing",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "nova-med-semey",
+    "name": "Nova Medical Centre",
+    "city": "Семей",
+    "website": "https://nova-med.kz/",
+    "price_url": "https://nova-med.kz/semey",
+    "booking_url": "https://nova-med.kz/semey",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "hak-taldykorgan",
+    "name": "Медицинский центр ХАК",
+    "city": "Талдыкорган",
+    "website": "https://hakmedical.kz/",
+    "price_url": "https://hakmedical.kz/ru/page/uslugi-polikliniki-g-taldykorgan",
+    "booking_url": "https://hakmedical.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "brak-semya-taraz",
+    "name": "Брак и семья",
+    "city": "Тараз",
+    "website": "https://online.tararaka.kz/",
+    "price_url": "https://online.tararaka.kz/",
+    "booking_url": "https://online.tararaka.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "home-doctor-taraz",
+    "name": "Домашний доктор",
+    "city": "Тараз",
+    "website": "https://taraz.zapoy.clinic/",
+    "price_url": "https://taraz.zapoy.clinic/price/",
+    "booking_url": "https://taraz.zapoy.clinic/price/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "daniyamed-turkestan",
+    "name": "Дания Мед",
+    "city": "Туркестан",
+    "website": "https://daniyamed.kz/",
+    "price_url": "https://daniyamed.kz/prejskurant/",
+    "booking_url": "https://daniyamed.kz/prejskurant/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "elitemed-uralsk",
+    "name": "EliteMed",
+    "city": "Уральск",
+    "website": "https://elitemed.kz/",
+    "price_url": "https://elitemed.kz/price",
+    "booking_url": "https://elitemed.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "sitimed-uralsk",
+    "name": "SitiMed",
+    "city": "Уральск",
+    "website": "https://www.sitimed.kz/",
+    "price_url": "https://www.sitimed.kz/price",
+    "booking_url": "https://www.sitimed.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "nova-med-oskemen",
+    "name": "Nova Medical Centre",
+    "city": "Усть-Каменогорск",
+    "website": "https://nova-med.kz/ust-kamenogorsk",
+    "price_url": "https://nova-med.kz/ust-kamenogorsk",
+    "booking_url": "https://nova-med.kz/ust-kamenogorsk",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "asmedek-oskemen",
+    "name": "Асмедэк",
+    "city": "Усть-Каменогорск",
+    "website": "https://asmedek.kz/",
+    "price_url": "https://asmedek.kz/",
+    "booking_url": "https://asmedek.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "euromed-oskemen",
+    "name": "Евромед",
+    "city": "Усть-Каменогорск",
+    "website": "https://www.euromed.kz/",
+    "price_url": "https://www.euromed.kz/price",
+    "booking_url": "https://www.euromed.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "citymed-shymkent",
+    "name": "CITYMED",
+    "city": "Шымкент",
+    "website": "https://city-med.kz/",
+    "price_url": "https://city-med.kz/prices/",
+    "booking_url": "https://city-med.kz/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "darmed-shymkent",
+    "name": "DARMED",
+    "city": "Шымкент",
+    "website": "https://darmedkz.com/",
+    "price_url": "https://darmedkz.com/prices",
+    "booking_url": "https://darmedkz.com/",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "sunkar-premium-shymkent",
+    "name": "Sunkar Premium",
+    "city": "Шымкент",
+    "website": "https://sunkarpremium.kz/",
+    "price_url": "https://sunkarpremium.kz/ru/prices",
+    "booking_url": "https://sunkarpremium.kz/ru/prices",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "kozhabekova-shymkent",
+    "name": "Клиника Кожабекова",
+    "city": "Шымкент",
+    "website": "https://kozhabekova.kz/",
+    "price_url": "https://kozhabekova.kz/ru/prices",
+    "booking_url": "https://kozhabekova.kz/ru/prices",
+    "private": true,
+    "enabled": true
+  },
+  {
+    "key": "khadisha-shymkent",
+    "name": "Клиника Хадиша",
+    "city": "Шымкент",
+    "website": "https://khadisha.kz/",
+    "price_url": "https://khadisha.kz/",
+    "booking_url": "https://khadisha.kz/",
+    "private": true,
+    "enabled": true
+  }
+]
