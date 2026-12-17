@@ -10,11 +10,12 @@ from http import HTTPStatus
 from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 import psycopg2
 from psycopg2 import errors
 
+import api
 import favorites
 from catalog import fetch_catalog, fetch_clinic
 
@@ -23,8 +24,8 @@ DATABASE_URL = os.environ.get("DATABASE_URL") or (ROOT / ".local/database_url").
 HOST = "127.0.0.1"
 PORT = int(os.environ.get("PORT", "8000"))
 MAX_BODY = 4096
-PUBLIC = {"login.html", "register.html", "css/style.css", "css/auth.css", "js/auth.js"}
-PROTECTED = {"index.html", "results.html", "clinic.html", "js/app.js", "js/features.js"}
+PUBLIC = {"login.html", "register.html", "partners.html", "css/style.css", "css/auth.css", "js/auth.js", "js/partners.js"}
+PROTECTED = {"index.html", "results.html", "clinic.html", "appointments.html", "cabinet.html", "js/app.js", "js/features.js", "js/b2b.js"}
 # Practice 10 fixes: both spellings of the local address are the same site for the browser
 ALLOWED_ORIGINS = {f"http://127.0.0.1:{PORT}", f"http://localhost:{PORT}"}
 SECURITY_HEADERS = (
@@ -99,11 +100,15 @@ class Handler(BaseHTTPRequestHandler):
             with connection() as db, db.cursor() as cur:
                 cur.execute("SELECT username,first_name,last_name,phone FROM users WHERE id=%s",(user[0],))
                 row=cur.fetchone()
-            return self.reply(200, {"username":row[0],"first_name":row[1],"last_name":row[2],"phone":row[3]})
+                extra = api.me_extra(cur, user[0])
+            return self.reply(200, {"username":row[0],"first_name":row[1],"last_name":row[2],"phone":row[3],**extra})
         if path == "api/catalog":
             return self.catalog()
         if path == "api/favorites":
             return self.favorite_ids()
+        if path in api.GET_ROUTES:
+            query = parse_qs(urlsplit(self.path).query)
+            return self.guarded(lambda db: api.GET_ROUTES[path](db, self.current_user[0], query))
         if path.startswith("api/clinic/"):
             return self.clinic_detail(path.rsplit("/",1)[-1])
         if path not in PUBLIC | PROTECTED:
@@ -125,7 +130,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         path = urlsplit(self.path).path
-        if path not in {"/api/register", "/api/login", "/api/logout", "/api/favorites/add", "/api/favorites/remove"}:
+        if path not in {"/api/register", "/api/login", "/api/logout", "/api/favorites/add", "/api/favorites/remove"} | set(api.ROUTES):
             return self.send_error(404)
         origin = self.headers.get("Origin")
         if origin and origin not in ALLOWED_ORIGINS:
@@ -138,6 +143,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(413, {"error":"Сұрау тым үлкен"})
         if path.startswith("/api/favorites/"):
             return self.favorite_change(path.rsplit("/", 1)[-1], length)
+        if path in api.ROUTES:
+            return self.json_route(path, length)
         if path == "/api/logout":
             token = self.token()
             if token:
@@ -188,12 +195,49 @@ class Handler(BaseHTTPRequestHandler):
             cur.execute("INSERT INTO sessions(token_hash,user_id,expires_at) VALUES (%s,%s,%s)",(hashlib.sha256(token.encode()).hexdigest(),user[0],datetime.now(timezone.utc)+timedelta(days=7)))
         return self.reply(200 if path.endswith("login") else 201, {"ok":True,"username":user[1]}, f"msp_session={token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=604800")
 
+    def json_route(self, path, length):
+        """Generic JSON POST: parse, check the object shape, run the handler, map errors to statuses."""
+        raw = self.rfile.read(length)
+        try:
+            body = json.loads(raw)
+        except ValueError:
+            return self.reply(400, {"error": "Сұрау пішімі қате"})
+        if not isinstance(body, dict):
+            return self.reply(400, {"error": "Сұрау пішімі қате"})
+        handler, needs_login = api.ROUTES[path]
+        if needs_login:
+            return self.guarded(lambda db: api.run(handler, db, self.current_user[0], body))
+        if not self.rate_ok(path):
+            return self.reply(429, {"error": "Сұраулар тым жиі. Кейінірек қайталаңыз"})
+        try:
+            db = connection()
+            try:
+                status, data = api.run(handler, db, None, body)
+            finally:
+                db.close()
+        except psycopg2.Error:
+            return self.reply(503, {"error": "Дерекқор қолжетімсіз"})
+        return self.reply(status, data)
+
+    HITS = {}
+
+    def rate_ok(self, key, limit=8, window=3600):
+        """In-memory limit for public forms: at most `limit` requests per client address and hour."""
+        import time
+        now, ip = time.time(), self.client_address[0]
+        hits = [t for t in Handler.HITS.get((key, ip), []) if now - t < window]
+        if len(hits) >= limit:
+            Handler.HITS[(key, ip)] = hits
+            return False
+        hits.append(now); Handler.HITS[(key, ip)] = hits
+        return True
+
     def catalog(self):
         return self.guarded(lambda db: (200, fetch_catalog(db)))
 
     def clinic_detail(self, source_key):
         def work(db):
-            data = fetch_clinic(db, source_key)
+            data = fetch_clinic(db, source_key, self.current_user[0])
             return (200, data) if data else (404, {"error": "Клиника табылмады"})
         return self.guarded(work)
 

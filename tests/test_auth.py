@@ -48,6 +48,8 @@ class FakeCursor:
         elif sql.startswith("SELECT u.id"):
             found = self.db.sessions.get(values[0])
             self.result = next(((u[0], u[1]) for u in self.db.users.values() if found and u[0] == found[0]), None)
+        elif sql.startswith("SELECT u.role"):
+            self.result = ("patient", None)
         elif sql.startswith("DELETE FROM sessions"):
             self.db.sessions.pop(values[0], None)
         else:

@@ -65,7 +65,9 @@
           return;
         }
         sessionStorage.setItem("msp_flash",isRegister?"Тіркелу сәтті аяқталды. Қош келдіңіз!":"Жүйеге кірдіңіз");
-        location.assign("/index.html");
+        let target="/index.html";
+        try{const me=await (await fetch("/api/me")).json();if(me.role==="partner")target="/cabinet.html";}catch(_){}
+        location.assign(target);
       }catch(_){error.textContent="Серверге қосылу мүмкін болмады. Интернетті тексеріп, қайта көріңіз.";}
       finally{button.disabled=false;button.innerHTML=label;}
     });
@@ -73,6 +75,8 @@
     fetch("/api/me").then(r=>r.ok?r.json():Promise.reject()).then(data=>{
       const name=$("#account-name");
       if(name)name.textContent=[data.first_name,data.last_name].filter(Boolean).join(" ")||data.username;
+      const nav=$(".topbar nav");
+      if(nav&&data.role==="partner"&&!nav.querySelector('[href="cabinet.html"]')){const a=document.createElement("a");a.href="cabinet.html";a.textContent="Кабинет";if(document.body.dataset.page==="cabinet")a.className="active";nav.appendChild(a);}
     }).catch(()=>location.assign("/login.html"));
     const logout=$("#logout");
     if(logout)logout.addEventListener("click",async()=>{
